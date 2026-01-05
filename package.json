@@ -1,0 +1,23 @@
+{
+  "name": "google-sheets-api",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node parser-translations.cjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/dendibaev-dev/google-sheets-api.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dendibaev-dev/google-sheets-api/issues"
+  },
+  "homepage": "https://github.com/dendibaev-dev/google-sheets-api#readme",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}

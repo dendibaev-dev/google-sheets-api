@@ -1,0 +1,9 @@
+{
+  "title": "Dashboard",
+  "user": {
+    "title": "Account",
+    "settings": {
+      "edit": "Edit"
+    }
+  }
+}
